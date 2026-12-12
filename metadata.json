@@ -1,0 +1,6 @@
+{
+  "name": "KineCut Studio",
+  "description": "2D character rigging, Nanobanana part decomposition, spring physics, and keyframe animation studio.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
